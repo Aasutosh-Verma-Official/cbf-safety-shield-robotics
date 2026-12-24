@@ -1,0 +1,83 @@
+{
+  "n_scenarios": 100,
+  "seed": 42,
+  "dt_s": 0.02,
+  "robot_params": {
+    "radius_m": 0.25,
+    "lookahead_m": 0.2,
+    "safety_margin_m": 0.14,
+    "r_eff_m": 0.5900000000000001,
+    "v_min_mps": -0.6,
+    "v_max_mps": 1.5,
+    "omega_max_radps": 2.6
+  },
+  "controllers": {
+    "unshielded": {
+      "collisions": 97,
+      "collision_rate_pct": 97.0,
+      "safe_goal_success_count": 3,
+      "safe_goal_success_pct": 3.0,
+      "goal_reached_any_pct": 100.0,
+      "min_clearance_m": -0.8431,
+      "mean_episode_min_clearance_m": -0.5188,
+      "intervention_rate_pct": 0.0,
+      "mean_control_deviation": 0.0,
+      "max_slack": 0.0,
+      "mean_solve_us": 0.62,
+      "p99_solve_us": 0.96
+    },
+    "apf": {
+      "collisions": 1,
+      "collision_rate_pct": 1.0,
+      "safe_goal_success_count": 33,
+      "safe_goal_success_pct": 33.0,
+      "goal_reached_any_pct": 33.0,
+      "min_clearance_m": -0.4421,
+      "mean_episode_min_clearance_m": 0.4783,
+      "intervention_rate_pct": 85.31,
+      "mean_control_deviation": 1.7941,
+      "max_slack": 0.0,
+      "mean_solve_us": 11.25,
+      "p99_solve_us": 19.74
+    },
+    "static_cbf": {
+      "collisions": 10,
+      "collision_rate_pct": 10.0,
+      "safe_goal_success_count": 77,
+      "safe_goal_success_pct": 77.0,
+      "goal_reached_any_pct": 83.0,
+      "min_clearance_m": -0.2384,
+      "mean_episode_min_clearance_m": 0.2124,
+      "intervention_rate_pct": 57.33,
+      "mean_control_deviation": 0.8892,
+      "max_slack": 1.795258,
+      "mean_solve_us": 114.95,
+      "p99_solve_us": 267.66
+    },
+    "tv_cbf": {
+      "collisions": 0,
+      "collision_rate_pct": 0.0,
+      "safe_goal_success_count": 82,
+      "safe_goal_success_pct": 82.0,
+      "goal_reached_any_pct": 82.0,
+      "min_clearance_m": 0.0033,
+      "mean_episode_min_clearance_m": 0.2856,
+      "intervention_rate_pct": 57.78,
+      "mean_control_deviation": 0.9165,
+      "max_slack": 1.289056,
+      "mean_solve_us": 120.72,
+      "p99_solve_us": 274.03
+    }
+  },
+  "showcase": {
+    "unshielded_collided": true,
+    "unshielded_collision_step": 95,
+    "unshielded_min_clearance_m": -0.8022,
+    "tv_cbf_collided": false,
+    "tv_cbf_reached_goal": true,
+    "tv_cbf_goal_step": 631,
+    "tv_cbf_min_clearance_m": 0.3258,
+    "tv_cbf_min_h": 0.0004,
+    "tv_cbf_intervention_rate_pct": 50.95
+  }
+}
